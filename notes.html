@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Notes</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="app-body">
+  <div class="page-shell">
+    <div class="blur-bg"></div>
+
+    <main class="app-frame">
+      <header class="page-top">
+        <div class="top-bar">
+          <div class="top-left-controls">
+            <div id="topPlayerIcon" class="top-player-icon" aria-hidden="true"></div>
+            <a class="top-home-link" href="index.html">Home</a>
+          </div>
+          <div class="title-wrap">
+            <h1>Notes</h1>
+          </div>
+        </div>
+      </header>
+
+      <section class="content-area app-panel notes-page">
+        <div class="panel-card notebook-card">
+          <h2>Add Note</h2>
+          <textarea id="notebookInput" class="note-input" placeholder="Type a note..."></textarea>
+          <button id="addNotebookNoteBtn" class="wide-ui-btn" type="button">Add Note</button>
+        </div>
+
+        <div class="panel-card whiteboard-card">
+          <div class="toolbar">
+            <button class="tool-btn active-tool" data-tool="cursor" type="button">Cursor</button>
+            <button class="tool-btn" data-tool="pen" type="button">Pen</button>
+            <button class="tool-btn" data-tool="eraser" type="button">Eraser</button>
+            <button class="tool-btn" data-tool="highlighter" type="button">Highlight</button>
+            <button id="clearCanvasBtn" class="tool-btn danger-tool" type="button">Clear</button>
+          </div>
+
+          <div class="drawing-stage plain-stage" id="drawingStage">
+            <div id="notebookList" class="whiteboard-document" data-mode="document"></div>
+            <canvas id="drawCanvas"></canvas>
+            <div id="stickyLayer" class="sticky-layer"></div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="bottom-bar bottom-bar-three">
+        <a href="map.html" class="nav-button">Map</a>
+        <div class="nav-divider"></div>
+
+        <a href="notes.html" class="nav-button active-tab">Notes</a>
+        <div class="nav-divider"></div>
+
+        <a href="inventory.html" class="nav-button">Inventory</a>
+      </footer>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

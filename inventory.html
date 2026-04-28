@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inventory</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="app-body">
+  <div class="page-shell">
+    <div class="blur-bg"></div>
+
+    <main class="app-frame">
+      <header class="page-top">
+        <div class="top-bar">
+          <div class="top-left-controls">
+            <div id="topPlayerIcon" class="top-player-icon" aria-hidden="true"></div>
+            <a class="top-home-link" href="index.html">Home</a>
+          </div>
+          <div class="title-wrap">
+            <h1>Inventory</h1>
+          </div>
+        </div>
+      </header>
+
+      <section class="content-area app-panel inventory-page">
+        <div class="panel-card gold-card">
+          <h2>Total Gold</h2>
+          <div id="totalGold" class="gold-total">0</div>
+        </div>
+
+        <div id="playerGoldList" class="player-gold-list"></div>
+
+        <div class="panel-card inventory-card">
+          <h2>Inventory List</h2>
+          <div class="inventory-add-row">
+            <input id="inventoryInput" type="text" placeholder="Item name">
+            <input id="inventoryAmountInput" type="number" inputmode="numeric" min="1" step="1" placeholder="Quantity">
+            <button id="addInventoryItemBtn" class="small-ui-btn" type="button">Add</button>
+          </div>
+          <div id="inventoryList" class="item-list"></div>
+        </div>
+      </section>
+
+      <footer class="bottom-bar bottom-bar-three">
+        <a href="map.html" class="nav-button">Map</a>
+        <div class="nav-divider"></div>
+
+        <a href="notes.html" class="nav-button">Notes</a>
+        <div class="nav-divider"></div>
+
+        <a href="inventory.html" class="nav-button active-tab">Inventory</a>
+      </footer>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

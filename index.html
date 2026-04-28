@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="app-body">
+  <div class="page-shell">
+    <div class="blur-bg"></div>
+
+    <main class="app-frame">
+      <header class="page-top">
+        <div class="top-bar">
+          <div class="top-left-controls">
+            <div id="topPlayerIcon" class="top-player-icon" aria-hidden="true"></div>
+          </div>
+          <div class="title-wrap">
+            <h1>Home</h1>
+          </div>
+        </div>
+      </header>
+
+      <section class="content-area app-panel">
+        <div class="player-select-wrap">
+          <div id="playerList" class="player-list"></div>
+          <button id="addPlayerBtn" class="wide-ui-btn" type="button">Add Player</button>
+        </div>
+
+        <div id="playerEditor" class="player-editor" hidden>
+          <div class="player-editor-card">
+            <div class="player-editor-title">Edit Player</div>
+
+            <label class="player-editor-label" for="playerEditorName">Name</label>
+            <input id="playerEditorName" class="player-editor-input" type="text" autocomplete="off">
+
+            <div class="player-editor-label">Color</div>
+            <div id="playerEditorColors" class="player-editor-colors"></div>
+
+            <div class="player-editor-actions">
+              <button id="playerEditorSaveBtn" class="small-ui-btn" type="button">Save</button>
+              <button id="playerEditorRemoveBtn" class="remove-btn" type="button">Remove</button>
+              <button id="playerEditorCancelBtn" class="small-ui-btn" type="button">Cancel</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="bottom-bar bottom-bar-three">
+        <a href="map.html" class="nav-button">Map</a>
+        <div class="nav-divider"></div>
+
+        <a href="notes.html" class="nav-button">Notes</a>
+        <div class="nav-divider"></div>
+
+        <a href="inventory.html" class="nav-button">Inventory</a>
+      </footer>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
