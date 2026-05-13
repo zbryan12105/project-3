@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>Map</title>
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -15,10 +15,16 @@
         <div class="top-bar">
           <div class="top-left-controls">
             <div id="topPlayerIcon" class="top-player-icon" aria-hidden="true"></div>
-            <a class="top-home-link" href="index.html">Home</a>
           </div>
           <div class="title-wrap">
             <h1>Map</h1>
+          </div>
+          <div class="top-right-controls">
+            <a class="top-home-link" href="index.html" aria-label="Home">
+              <svg class="top-home-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path fill="currentColor" d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8h5z"/>
+              </svg>
+            </a>
           </div>
         </div>
       </header>
