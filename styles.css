@@ -67,8 +67,7 @@ body.app-body {
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 8px 14px;
-  padding-top: max(8px, env(safe-area-inset-top, 0px));
+  padding: max(8px, env(safe-area-inset-top, 0px)) max(14px, env(safe-area-inset-right, 0px)) 8px max(14px, env(safe-area-inset-left, 0px));
 }
 
 .top-bar {
@@ -84,7 +83,7 @@ body.app-body {
   text-align: center;
   line-height: 1;
   pointer-events: none;
-  padding: 0 48px;
+  padding: 0 52px;
   max-width: 100%;
 }
 
@@ -95,6 +94,7 @@ body.app-body {
   transform: translateY(-50%);
   display: flex;
   align-items: center;
+  justify-content: flex-end;
   gap: 10px;
 }
 
@@ -646,24 +646,13 @@ body.app-body {
 }
 
 .inventory-add-row input {
-  flex: 1 1 auto;
-}
-
-.inventory-add-row #inventoryInput {
-  flex: 1 1 140px;
-  min-width: min(100%, 140px);
-}
-
-#inventoryAmountInput {
-  flex: 0 1 100px;
-  width: auto;
-  max-width: 120px;
-  min-width: 72px;
+  flex: 1 1 0;
+  min-width: 0;
 }
 
 .inventory-add-row .small-ui-btn {
-  flex: 1 1 auto;
-  min-width: min(100%, 72px);
+  flex: 0 0 auto;
+  min-width: 72px;
 }
 
 .item-list,
